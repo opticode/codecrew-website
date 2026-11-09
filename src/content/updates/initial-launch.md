@@ -13,7 +13,7 @@ Built from the ground up with **Astro 5**, **Vue 3**, and **Tailwind CSS 4**, th
 
 - **Services overview** — learn what we build and how we work
 - **Our Edge** — understand what makes CodeCrew different
-- **Blog** — thoughts on software development, AI, and building great products
+- **Blog** — thoughts on software development, architecture, and building great products
 - **Contact form** — reach out directly from the site
 
 ## Technical highlights

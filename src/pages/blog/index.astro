@@ -8,13 +8,13 @@ const posts = (await getCollection('blog'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 
-<BaseLayout title="Blog — CodeCrew Software" description="Thoughts on software development, AI, and building great products.">
+<BaseLayout title="Blog — CodeCrew Software" description="Thoughts on software development, architecture, and building great products.">
   <section class="pt-32 pb-20 px-4">
     <div class="max-w-5xl mx-auto">
       <div class="text-center mb-16">
         <h1 class="section-heading">Blog</h1>
         <p class="section-subheading">
-          Thoughts on software development, AI, and building great products.
+          Thoughts on software development, architecture, and building great products.
         </p>
       </div>
 

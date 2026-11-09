@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: 'CodeCrew Software Inc.',
-  tagline: 'AI-Powered Development. Human-Driven Excellence.',
+  tagline: 'Custom Software. Built Fast. Built Right.',
   description:
-    'We build exceptional software at unprecedented speed — an elite crew of AI agents guided by three decades of engineering mastery.',
+    'Custom software development and technology consulting, delivered at remarkable speed — led by a software architect with 20+ years of experience.',
   url: 'https://codecrew.ca',
   email: 'hello@codecrew.ca',
   location: 'Rossland, British Columbia, Canada',
@@ -44,40 +44,42 @@ From bonspiel registration systems to membership databases and financial trackin
     icon: 'lucide:code-2',
     badge: null,
     description:
-      'Full-stack application development tailored to your needs. From concept through deployment, we build software that solves real problems with clean, maintainable code.',
-    longDescription: `We deliver full-stack custom software — from initial concept and architecture through deployment and ongoing support. Every project starts with understanding the real problem you're trying to solve, not just the feature list you think you need.
+      'Desktop, backend, systems, mobile, or web — in virtually any language or platform, delivered fast. From concept through deployment, we build software that solves real problems with clean, maintainable code.',
+    longDescription: `We deliver custom software of every kind — from initial concept and architecture through deployment and ongoing support. Every project starts with understanding the real problem you're trying to solve, not just the feature list you think you need.
 
-Our development process leverages AI-augmented workflows to move fast without cutting corners. We write clean, well-tested, maintainable code using modern frameworks and best practices. Whether you need a web application, API, data pipeline, or internal tool, we build it to last.
+Because every project is led directly by a senior architect — no account managers, no hand-offs, no layers of process — we move remarkably fast without cutting corners. We write clean, well-tested, maintainable code using modern frameworks and best practices. Whether you need a desktop application, high-performance service, web or mobile app, API, data pipeline, or internal tool, we build it to last.
 
-We specialize in Python, Django, Vue.js, TypeScript, and modern web technologies — but our three decades of experience span virtually every language and platform. We pick the right tools for your specific problem, not whatever's trendy this quarter.`,
+We're not limited to the web. Our 20+ years of experience span desktop applications, backend services, systems programming, mobile, and web — in C#/.NET, C++, Rust, Python, TypeScript, and virtually any other language or platform your project calls for. We pick the right tools for your specific problem, not whatever's trendy this quarter.`,
   },
   {
-    title: 'Digital Modernization & AI Consulting',
-    slug: 'digital-modernization-ai-consulting',
-    icon: 'lucide:sparkles',
+    title: 'Technology Consulting & Architecture',
+    slug: 'technology-consulting',
+    icon: 'lucide:compass',
     badge: null,
     description:
-      'Strategic consulting for organizations navigating digital transformation. Specializing in practical AI integration, agentic workflows, and modernization strategies that actually deliver results.',
-    longDescription: `We help organizations cut through the AI hype and find practical, high-impact ways to integrate modern technology into their workflows. Our consulting engagements focus on actionable strategies — not slide decks that gather dust.
+      'Senior-level guidance on software architecture, system modernization, technology strategy, and getting your team genuinely productive with AI. Practical advice from someone who has designed and built systems for over two decades.',
+    longDescription: `We help organizations make better technology decisions — and avoid expensive ones. Our consulting engagements focus on actionable recommendations, not slide decks that gather dust.
 
-Whether you're looking to automate repetitive processes, build agentic AI workflows, modernize legacy systems, or simply understand what AI can (and can't) do for your business, we bring hands-on expertise grounded in real-world implementation. We've built production AI systems, not just prototypes.
+Typical engagements include architecture reviews, modernizing legacy systems, choosing a technology stack, untangling a struggling project, and planning integrations between systems. We bring more than 20 years of hands-on software architecture experience across enterprise systems, community organizations, and everything in between.
 
-Our approach is honest and pragmatic. We'll tell you where AI will genuinely transform your operations and where simpler solutions are the better investment. Every recommendation comes with a clear implementation path and realistic expectations for timeline and ROI.`,
+We also help companies and development teams become genuinely productive with AI. That means choosing the right tools, setting up practical workflows, coaching developers on using AI assistants effectively and safely, and putting sensible guardrails around code quality, security, and data privacy. The goal isn't hype; it's measurable gains in what your team ships.
+
+Our approach is honest and pragmatic. We'll tell you where an investment will genuinely transform your operations and where a simpler solution is the better choice. Every recommendation comes with a clear implementation path and realistic expectations for timeline and cost.`,
   },
 ];
 
 export const edge = [
   {
     icon: 'lucide:zap',
-    title: 'Unprecedented Development Speed',
+    title: 'Remarkable Delivery Speed',
     description:
-      "Our development crew isn't a team of juniors — it's an elite squad of top-tier AI agents working in concert, orchestrated through sophisticated toolchains and workflows. What takes traditional teams weeks, we deliver in days.",
+      "No bloated teams, no layers of management, no hand-offs between departments. A senior architect works directly on your project with a lean, modern toolchain. What takes traditional teams weeks, we often deliver in days.",
   },
   {
     icon: 'lucide:brain',
-    title: '30+ Years of Human Mastery',
+    title: '20+ Years of Architecture Experience',
     description:
-      "AI is the engine. Experience is the steering wheel. Every line of code is guided by three decades of software architecture across virtually every language, platform, and paradigm. We've seen what works, what fails, and what lasts.",
+      "Every project is guided by more than two decades of software architecture across virtually every language, platform, and paradigm. We've seen what works, what fails, and what lasts — and we build accordingly.",
   },
   {
     icon: 'mdi:leaf-maple',
@@ -89,24 +91,28 @@ export const edge = [
     icon: 'lucide:gem',
     title: 'Quality Over Quantity',
     description:
-      "We don't ship fast and break things. We ship fast and build things right. AI-augmented development means speed WITHOUT sacrificing code quality, test coverage, or maintainability.",
+      "We don't ship fast and break things. We ship fast and build things right. Speed never comes at the expense of code quality, test coverage, or maintainability.",
   },
 ];
 
 export const about = {
   heading: 'About CodeCrew',
-  text: `CodeCrew Software Inc. is a BC-incorporated software company blending decades of hands-on engineering experience with cutting-edge AI-augmented development practices.
+  text: `CodeCrew Software Inc. is a BC-incorporated software company offering custom software development and technology consulting, built on more than 20 years of hands-on engineering experience.
 
-Founded by a veteran software architect with experience spanning enterprise systems, community organizations, and everything in between — we bring the craft and care of experienced engineering to every project, amplified by the speed and capability of modern AI tooling.`,
+Founded by a veteran software architect with experience spanning enterprise systems, community organizations, and everything in between — we bring the craft and care of experienced engineering to every project, with the speed and responsiveness only a small, senior-led company can offer.`,
   techStack: [
+    'C#',
+    '.NET',
+    'C++',
+    'Rust',
     'Python',
+    'TypeScript',
     'Django',
     'Vue.js',
-    'TypeScript',
-    'Tailwind CSS',
-    'SQLite',
+    'SQL Server',
     'PostgreSQL',
-    'Astro',
+    'SQLite',
+    'And many more',
   ],
 };
 

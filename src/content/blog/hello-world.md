@@ -1,35 +1,35 @@
 ---
-title: "Why We Built CodeCrew Around AI-Augmented Development"
-description: "The story behind our approach to software development — blending three decades of human expertise with cutting-edge AI agents."
+title: "Why We Built CodeCrew"
+description: "The story behind our approach to software development — senior expertise, lean delivery, and software that's built fast and built right."
 date: 2025-06-15
-tags: ["ai", "development", "company"]
+tags: ["development", "company"]
 ---
 
-Software development is at an inflection point. The rise of large language models and AI coding assistants has fundamentally changed what's possible for small, focused teams. At CodeCrew, we're leaning into that change — not as a gimmick, but as a genuine force multiplier.
+For decades, shipping great software meant assembling large teams, burning through budgets, and hoping that coordination overhead didn't eat your velocity alive. Enterprise projects that should take months stretched into years. Small businesses and community organizations often couldn't afford custom software at all.
 
-## The Old Way vs. The New Way
+CodeCrew exists to change that.
 
-For decades, shipping great software meant assembling large teams, burning through budgets, and hoping that coordination overhead didn't eat your velocity alive. Enterprise projects that should take months stretched into years. Small businesses couldn't afford custom software at all.
+## Small, Senior, and Fast
 
-AI changes that equation. Not by replacing developers — the "AI will take your job" narrative misses the point entirely — but by amplifying what experienced developers can accomplish.
+Most of the time lost on software projects isn't spent writing code. It's spent in hand-offs, status meetings, re-explaining requirements, and fixing decisions that were made by someone without the experience to see the consequences.
+
+At CodeCrew, the person who talks to you about your problem is the same person who designs and builds the solution. No account managers, no junior developers learning on your dime, no layers of process. That's what makes it possible to deliver in days what often takes traditional teams weeks.
 
 ## Experience Is the Differentiator
 
-Here's what we've learned after three decades in this industry: **AI is only as good as the person steering it.**
+After more than 20 years as a software architect, here's what we've learned: **the biggest wins come from the right decisions early on.**
 
-A junior developer using AI tools will produce junior-quality code faster. An experienced architect using those same tools will produce production-grade systems at unprecedented speed. The AI doesn't replace judgment, taste, or architectural intuition — it accelerates execution.
-
-That's the CodeCrew model. Deep human expertise, amplified by AI agents that handle the repetitive, mechanical aspects of software development. The result is software that's built right *and* built fast.
+Picking a sensible architecture, the right tools for the job, and the simplest design that will actually hold up — those choices determine whether a system is a pleasure to maintain for years or a liability within months. Experience doesn't just make development faster; it prevents the expensive rewrites that happen when those decisions go wrong.
 
 ## What This Means for Our Clients
 
-- **Faster delivery** — projects that traditionally take weeks are completed in days
-- **Lower cost** — smaller team, less overhead, savings passed to you
-- **Higher quality** — more time for architecture and testing, less time on boilerplate
+- **Faster delivery** — projects that traditionally take weeks are often completed in days
+- **Lower cost** — a lean team with no overhead, savings passed to you
+- **Higher quality** — clean, tested, maintainable code designed to last
 - **Canadian-focused** — we understand Canadian business, tax law, and regulations
 
 ## Looking Forward
 
-We're just getting started. As AI capabilities continue to evolve, so will our workflows. But our core principle won't change: technology serves the craft, not the other way around.
+We're just getting started. Tools and technologies will keep evolving, and so will our workflows. But our core principle won't change: technology serves the craft, not the other way around.
 
-If you have a project in mind, [get in touch](/contact). We'd love to talk about how AI-augmented development can work for you.
+If you have a project in mind, [get in touch](/#contact). We'd love to talk about how we can help.
